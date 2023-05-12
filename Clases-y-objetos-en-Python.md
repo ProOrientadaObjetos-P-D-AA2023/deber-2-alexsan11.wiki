@@ -1,4 +1,4 @@
-__Clases y objetos en Python:__
+
 Python viene con multitud de tipos de datos integrados como, dict, list, set.
 
 __Clases y Objetos:__
@@ -55,3 +55,8 @@ jorge.print_name()
 jorge.print_school()
 
 Con las clases serás capaz de crear tus propios tipos de datos, y con los objetos serás capaz de crear instancias de estos tipos de datos.
+
+Programación.net. (s. f.). Cómo funcionan las clases y objetos en Python. Recuperado el 11 de mayo de 2023, de: https://programacion.net/articulo/como_funcionan_las_clases_y_objetos_en_python_1505
+
+Python Software Foundation. (2023). Tutorial de Python 3.9.7: 9. Clases. Recuperado el 11 de mayo de 2023, de:
+https://docs.python.org/es/3/tutorial/classes.html
